@@ -1,0 +1,20 @@
+body {
+    background-color: #1a1a1a;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: chartreuse;
+    margin-top: 100px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color:aqua;
+    color: black;
+}
